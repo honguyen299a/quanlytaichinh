@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.angular/
+.env
+.env.test
+*.log
+.npm-cache/
+backend/uploads/*
+!backend/uploads/.gitkeep
+.local/
+frontend/test-results/
+frontend/playwright-report/

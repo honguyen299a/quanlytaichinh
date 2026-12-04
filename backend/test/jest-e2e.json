@@ -1,0 +1,1 @@
+{ "rootDir": "..", "preset": "ts-jest", "testEnvironment": "node", "testMatch": ["**/test/*.e2e-spec.ts"], "testTimeout": 45000, "setupFiles": ["<rootDir>/test/load-env.cjs"] }

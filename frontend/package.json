@@ -1,0 +1,40 @@
+{
+ "name": "smart-expense-web",
+ "version": "1.0.0",
+ "private": true,
+ "engines": {
+  "node": ">=22.12.0"
+ },
+ "scripts": {
+  "start": "ng serve",
+  "build": "ng build",
+  "test": "ng test --watch=false",
+  "test:e2e": "playwright test"
+ },
+ "dependencies": {
+  "@angular/animations": "^21.0.0",
+  "@angular/cdk": "^21.0.0",
+  "@angular/common": "^21.0.0",
+  "@angular/compiler": "^21.0.0",
+  "@angular/core": "^21.0.0",
+  "@angular/forms": "^21.0.0",
+  "@angular/material": "^21.0.0",
+  "@angular/platform-browser": "^21.0.0",
+  "@angular/router": "^21.0.0",
+  "@fontsource/be-vietnam-pro": "^5.2.0",
+  "chart.js": "^4.4.0",
+  "ng2-charts": "^8.0.0",
+  "rxjs": "^7.8.0",
+  "tslib": "^2.8.0"
+ },
+ "devDependencies": {
+  "@angular/build": "^21.0.0",
+  "@angular/cli": "^21.0.0",
+  "@angular/compiler-cli": "^21.0.0",
+  "@playwright/test": "^1.65.1",
+  "dotenv": "^18.0.10",
+  "jsdom": "^27.0.0",
+  "typescript": "~5.9.0",
+  "vitest": "^4.0.0"
+ }
+}
